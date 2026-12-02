@@ -50,6 +50,13 @@ body {
   border-radius: 4px;
 }
 
+/* Hero cards sit on navy and white: orange ring with a white gap is visible on both */
+.hero-card:focus-visible {
+  outline-color: var(--color-amber);
+  outline-offset: 4px;
+  box-shadow: 0 0 0 3px #fff;
+}
+
 [data-theme="dark"] :focus-visible,
 [data-theme="dark"]:focus-visible {
   outline-color: #fff;

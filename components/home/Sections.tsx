@@ -126,7 +126,7 @@ export function FinalCta() {
 export function TrustRow() {
   return (
     <section aria-label={de.trustLine.label} className="border-b border-line bg-white">
-      <Container className="py-6 text-center">
+      <Container className="pb-8 pt-4 text-center">
         <p className="text-lg font-semibold text-heading">{de.trustLine.text}</p>
       </Container>
     </section>

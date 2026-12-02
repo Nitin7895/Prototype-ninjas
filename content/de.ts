@@ -7,7 +7,7 @@ export const de = {
   meta: {
     title: "EX-ADD | Werbeartikel aus Nürnberg",
     description:
-      "Werbeartikel und Werbemittel für Geschäftskunden. Persönliche Beratung, faire Kalkulation, zuverlässige Lieferung. Seit 2002 in Nürnberg.",
+      "Werbeartikel und Werbemittel für Geschäftskunden. Persönliche Beratung, faire Kalkulation, zuverlässige Lieferung. Ihr Partner in Nürnberg.",
   },
 
   company: {
@@ -52,16 +52,15 @@ export const de = {
   },
 
   hero: {
-    title: "Werbeartikel für Ihr Unternehmen. Persönlich beraten, zuverlässig geliefert.",
-    text: "Seit 2002 beraten wir Sie bei Auswahl und Veredelung Ihrer Werbemittel.",
+    title: "Werbeartikel für Ihr Unternehmen.",
+    text: "Persönlich beraten, sorgfältig veredelt und zuverlässig geliefert.",
     primary: "Angebot anfragen",
     secondary: "Produkte ansehen",
-    photoAlt: "Präsentkorb mit Wein, Pralinen und Schokolade",
   },
 
   trust: [
     {
-      title: "In Nürnberg zu Hause",
+      title: "Seit 2002 in Nürnberg",
       text: "Mit Wurzeln in Bayern.",
     },
     {
