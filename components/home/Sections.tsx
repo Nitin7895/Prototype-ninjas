@@ -82,10 +82,11 @@ export function CatalogueBand() {
           </div>
         </div>
         <div>
-          {/* PLACEHOLDER: link target for the catalogue download */}
-          <Button href="#kataloge" variant="primary">
+          {/* PLACEHOLDER: disabled until the catalogue files are provided */}
+          <Button disabled aria-disabled>
             {t.button}
           </Button>
+          <p className="mt-2 text-sm text-white/80">{t.note}</p>
         </div>
       </Container>
     </section>
@@ -99,7 +100,7 @@ export function FinalCta() {
     <section id="kontakt" aria-labelledby="cta-title" className="scroll-mt-24 py-16 md:py-24">
       <Container>
         <Reveal>
-          <div className="rounded-2xl bg-mist px-6 py-12 text-center shadow-card sm:px-12 md:py-16">
+          <div className="rounded-xl bg-mist px-6 py-12 text-center shadow-card sm:px-12 md:py-16">
             <h2 id="cta-title" className="mx-auto max-w-2xl text-3xl font-bold leading-tight text-heading sm:text-4xl">
               {t.title}
             </h2>

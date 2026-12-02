@@ -24,7 +24,6 @@ export function Logo({ onDark = false }: { onDark?: boolean }) {
         height={LOGO_HEIGHT}
         className="h-[52px] w-auto"
         unoptimized
-        priority
       />
     );
     return onDark ? <span className="inline-block rounded-lg bg-white px-3 py-2">{img}</span> : img;

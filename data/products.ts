@@ -8,22 +8,6 @@ export type CategoryId =
   | "suesswaren"
   | "praesentpakete";
 
-export type ImageKey =
-  | "umbrella"
-  | "pen"
-  | "bag"
-  | "bottle"
-  | "notebook"
-  | "polo"
-  | "usb"
-  | "powerbank"
-  | "mug"
-  | "calendar"
-  | "giftset"
-  | "board"
-  | "sweets"
-  | "cap";
-
 export type ProductPhoto = { src: string; alt: string; width: number; height: number };
 
 export type Colour = { name: string; hex: string };
@@ -43,7 +27,6 @@ export type Product = {
   minimumQuantity: number; // placeholder values
   finishingOptions: string[];
   badge?: "Neu" | "Angebot";
-  imageKey: ImageKey; // maps to the placeholder illustration in ProductImage
   /** Real photo (from ex-add.de, draft). When set it replaces the illustration. */
   image?: ProductPhoto;
   featured?: boolean;
@@ -94,7 +77,6 @@ export const products: Product[] = [
     minimumQuantity: 100,
     finishingOptions: ["Siebdruck", "Tampondruck"],
     badge: "Neu",
-    imageKey: "umbrella",
     image: { src: "/products/taschenschirm-nordwind.webp", alt: "Blauer Taschenschirm, aufgespannt", width: 640, height: 480 },
     featured: true,
     specs: {
@@ -123,7 +105,6 @@ export const products: Product[] = [
     unit: "Stück",
     minimumQuantity: 100,
     finishingOptions: ["Tampondruck", "Gravur"],
-    imageKey: "pen",
     image: { src: "/products/kugelschreiber-classic-alu.webp", alt: "Orangefarbener Kugelschreiber aus Aluminium mit Metallclip", width: 640, height: 480 },
     featured: true,
     specs: {
@@ -152,7 +133,6 @@ export const products: Product[] = [
     unit: "Stück",
     minimumQuantity: 100,
     finishingOptions: ["Siebdruck", "Stick"],
-    imageKey: "bag",
     image: { src: "/products/baumwolltasche-mit-reissverschluss.webp", alt: "Cremefarbene Baumwolltasche mit Reißverschluss", width: 640, height: 480 },
     featured: true,
     specs: {
@@ -182,7 +162,6 @@ export const products: Product[] = [
     minimumQuantity: 100,
     finishingOptions: ["Gravur", "Siebdruck"],
     badge: "Angebot",
-    imageKey: "bottle",
     image: { src: "/products/thermosflasche-thermo-500.webp", alt: "Thermosflasche aus Edelstahl mit grünem Griffband", width: 640, height: 480 },
     featured: true,
     specs: {
@@ -211,7 +190,6 @@ export const products: Product[] = [
     unit: "Stück",
     minimumQuantity: 100,
     finishingOptions: ["Prägung", "Siebdruck"],
-    imageKey: "notebook",
     image: { src: "/products/notizbuch-leder-optik-a5.webp", alt: "Notizbuch im Format A5 mit rotbraunem Einband in Leder-Optik und Verschlusslasche", width: 640, height: 480 },
     featured: true,
     specs: {
@@ -240,7 +218,6 @@ export const products: Product[] = [
     unit: "Stück",
     minimumQuantity: 100,
     finishingOptions: ["Stick", "Siebdruck"],
-    imageKey: "polo",
     image: { src: "/products/poloshirt-business.webp", alt: "Schwarzes Poloshirt mit Knopfleiste", width: 640, height: 480 },
     featured: true,
     specs: {
@@ -269,7 +246,6 @@ export const products: Product[] = [
     unit: "Stück",
     minimumQuantity: 100,
     finishingOptions: ["Tampondruck", "Gravur"],
-    imageKey: "usb",
     image: { src: "/products/usb-stick-swing-32gb.webp", alt: "USB-Sticks in Silber, Weiß, Blau, Rot und Schwarz", width: 640, height: 480 },
     featured: true,
     specs: {
@@ -299,7 +275,6 @@ export const products: Product[] = [
     minimumQuantity: 100,
     finishingOptions: ["Siebdruck", "Digitaldruck"],
     badge: "Angebot",
-    imageKey: "mug",
     featured: true,
     image: { src: "/products/keramiktasse-cafe.webp", alt: "Schwarze Tasse aus Keramik mit Henkel", width: 640, height: 480 },
     specs: {
@@ -328,7 +303,6 @@ export const products: Product[] = [
     unit: "Set",
     minimumQuantity: 100,
     finishingOptions: ["Banderole mit Logo", "Grußkarte"],
-    imageKey: "giftset",
     image: { src: "/products/praesentset-genuss.webp", alt: "Präsentkorb mit Wein, Pralinen und Schokolade", width: 640, height: 480 },
     specs: {
       size: "Box 24 × 18 × 9 cm",
@@ -365,7 +339,6 @@ export const productsAwaitingPhotos: Product[] = [
     minimumQuantity: 100,
     finishingOptions: ["Tampondruck", "Siebdruck"],
     badge: "Neu",
-    imageKey: "powerbank",
     featured: true,
     specs: {
       size: "10,2 × 6,3 × 0,9 cm",
@@ -393,7 +366,6 @@ export const productsAwaitingPhotos: Product[] = [
     unit: "Stück",
     minimumQuantity: 100,
     finishingOptions: ["Digitaldruck"],
-    imageKey: "calendar",
     specs: {
       size: "A3, 29,7 × 42 cm",
       material: "Papier 170 g/m², Metallspirale",
@@ -420,7 +392,6 @@ export const productsAwaitingPhotos: Product[] = [
     unit: "Stück",
     minimumQuantity: 100,
     finishingOptions: ["Gravur"],
-    imageKey: "board",
     specs: {
       size: "28 × 18 × 1,5 cm",
       material: "Buchenholz, geölt",
@@ -447,7 +418,6 @@ export const productsAwaitingPhotos: Product[] = [
     unit: "Stück",
     minimumQuantity: 100,
     finishingOptions: ["Banderole mit Logo"],
-    imageKey: "sweets",
     featured: false,
     specs: {
       size: "7 × 4,5 cm je Täfelchen",
@@ -476,7 +446,6 @@ export const productsAwaitingPhotos: Product[] = [
     minimumQuantity: 100,
     finishingOptions: ["Stick"],
     badge: "Angebot",
-    imageKey: "cap",
     specs: {
       size: "Einheitsgröße, verstellbar",
       material: "100 % Baumwolle",

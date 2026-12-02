@@ -81,8 +81,8 @@ export function QuoteRequestForm() {
 
   if (status === "done") {
     return (
-      <div className="mx-auto max-w-2xl rounded-2xl border border-line bg-white p-8 text-center shadow-card sm:p-12">
-        <CheckCircle2 className="mx-auto h-14 w-14 text-success" aria-hidden />
+      <div className="mx-auto max-w-2xl rounded-xl border border-line bg-white p-8 text-center shadow-card sm:p-12">
+        <CheckCircle2 className="mx-auto h-14 w-14 text-navy" aria-hidden />
         <h2 ref={successRef} tabIndex={-1} className="mt-5 text-3xl font-bold leading-tight text-heading outline-none">
           {t.success.title}
         </h2>
@@ -210,7 +210,7 @@ export function QuoteRequestForm() {
               {...err("consent")}
             />
             <span className="text-base text-ink">
-              {t.consent} <Link href="#" className="font-semibold text-navy underline">{t.consentLink}</Link> *
+              {t.consent} <Link href="/datenschutz" className="font-semibold text-navy underline">{t.consentLink}</Link> *
             </span>
           </label>
           {fieldError("consent")}

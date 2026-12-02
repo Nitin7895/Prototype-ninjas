@@ -29,7 +29,7 @@ export const de = {
     closeMenu: "Menü schließen",
     mainNav: "Hauptnavigation",
     breadcrumb: "Brotkrumen-Navigation",
-    placeholderImage: "Produktabbildung",
+    imageMissing: "Produktabbildung folgt",
   },
 
   topBar: {
@@ -112,17 +112,30 @@ export const de = {
 
   logoShowcase: {
     heading: "Ihr Logo auf Ihrem Werbeartikel",
-    intro:
-      "Dasselbe Logo, vier Verfahren: Wir beraten Sie, welche Veredelung zu Material, Auflage und Budget passt.",
-    productName: "Baumwolltasche",
-    productNote: "Beispielabbildung: Ihr Logo auf einem Werbeartikel",
+    intro: "Wir beraten Sie, welche Veredelung zu Material, Auflage und Budget passt.",
     items: [
-      { title: "Siebdruck", text: "Kräftige, flächige Farben. Ideal für Textilien und große Auflagen." },
-      { title: "Tampondruck", text: "Präzise auch auf gewölbten Flächen wie Stiften und Tassen." },
-      { title: "Gravur", text: "Dauerhaft und kratzfest auf Metall, Holz und Glas." },
-      { title: "Stick", text: "Hochwertige Stickerei für Polos, Caps und Jacken." },
+      {
+        title: "Siebdruck",
+        text: "Kräftige, deckende Farben. Ideal für Textilien und große Auflagen.",
+        alt: "Darstellung eines T-Shirts mit aufgedrucktem Logo",
+      },
+      {
+        title: "Tampondruck",
+        text: "Präzise auch auf gewölbten Flächen wie Kugelschreibern und Tassen.",
+        alt: "Darstellung eines Kugelschreibers mit aufgedrucktem Logo",
+      },
+      {
+        title: "Gravur / Prägung",
+        text: "Dauerhaft und edel auf Metall und Holz.",
+        alt: "Darstellung einer Metallflasche mit eingraviertem Logo",
+      },
+      {
+        title: "Stick",
+        text: "Hochwertige Veredelung für Textilien und Caps.",
+        alt: "Darstellung einer Cap mit aufgesticktem Logo",
+      },
     ],
-    cta: "Beratung zur Veredelung anfragen",
+    cta: "Beratung zur passenden Veredelung anfragen",
   },
 
   steps: {
@@ -174,6 +187,7 @@ export const de = {
     heading: "Aktuelle Kataloge",
     text: "Unsere Kataloge zeigen das Sortiment nach Themen geordnet. Sie erhalten sie als Download oder auf Wunsch gedruckt.",
     button: "Kataloge ansehen",
+    note: "Der Katalog-Download folgt, sobald die Kataloge vorliegen.",
   },
 
   cta: {
@@ -206,14 +220,14 @@ export const de = {
       {
         title: "Rechtliches",
         links: [
-          { label: "Datenschutz", href: "#" },
-          { label: "Impressum", href: "#" },
+          { label: "Datenschutz", href: "/datenschutz" },
+          { label: "Impressum", href: "/impressum" },
         ],
       },
     ],
     contactTitle: "Kontakt",
     note: "Exklusiv für Geschäftskunden. Preise zzgl. MwSt. und Versand.",
-    placeholderLine: "Konzeptentwurf: Texte, Preise und Teile der Abbildungen sind Platzhalter",
+    placeholderLine: "Konzeptentwurf: Bilder, Texte und Preise sind Platzhalter",
     imageCredit: "Produktbilder: ex-add.de (Entwurf)",
   },
 
@@ -231,7 +245,6 @@ export const de = {
       "Der endgültige Preis hängt von Menge und Veredelung ab. Wir erstellen Ihnen gern ein verbindliches Angebot.",
     add: "Zur Anfrage hinzufügen",
     callback: "Rückruf wünschen",
-    imageLabel: (n: number) => `Ansicht ${n}`,
     tabs: {
       description: "Beschreibung",
       specs: "Technische Daten",
@@ -313,6 +326,22 @@ export const de = {
       back: "Zur Startseite",
       more: "Weitere Produkte ansehen",
     },
+  },
+
+  legal: {
+    placeholderNote: "Platzhalter: Dieser Text wird vom Kunden geliefert und vor der Veröffentlichung ergänzt.",
+    privacyTitle: "Datenschutzerklärung",
+    privacyText:
+      "Hier steht später die Datenschutzerklärung der EX-ADD GmbH. Der Prototyp speichert keine Anfragen und sendet keine Daten an einen Server.",
+    imprintTitle: "Impressum",
+    imprintText: "Angaben gemäß § 5 DDG. Weitere Pflichtangaben ergänzt der Kunde vor der Veröffentlichung.",
+    back: "Zur Startseite",
+  },
+
+  notFound: {
+    title: "Seite nicht gefunden",
+    text: "Die gewünschte Seite existiert nicht oder wurde verschoben.",
+    button: "Zur Startseite",
   },
 } as const;
 

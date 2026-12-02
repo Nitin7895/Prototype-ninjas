@@ -16,12 +16,7 @@ export function ProductCard({ product }: { product: Product }) {
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white shadow-card transition-shadow duration-200 hover:shadow-[0_8px_28px_rgb(23_44_61/0.14)]">
       <Link href={href} className="relative block" tabIndex={-1} aria-hidden>
-        <ProductImage
-          imageKey={product.imageKey}
-          colour={product.colours[0].hex}
-          photo={product.image}
-          label={`${de.a11y.placeholderImage}: ${product.name}`}
-        />
+        <ProductImage photo={product.image} />
         {product.badge && (
           <span
             className={`absolute left-3 top-3 rounded-md px-2.5 py-1 text-sm font-bold ${

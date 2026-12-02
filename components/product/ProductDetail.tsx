@@ -19,7 +19,6 @@ export function ProductDetail({ product }: { product: Product }) {
   const { add } = useQuote();
   const uid = useId();
   const [colourIdx, setColourIdx] = useState(0);
-  const [imageIdx, setImageIdx] = useState(0);
   const [quantity, setQuantity] = useState(String(product.minimumQuantity));
   const [finishing, setFinishing] = useState(product.finishingOptions[0]);
   const [tab, setTab] = useState<TabId>("description");
@@ -82,41 +81,11 @@ export function ProductDetail({ product }: { product: Product }) {
       </nav>
 
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-14">
-        {/* Gallery (placeholder illustrations) */}
+        {/* Product photo (from ex-add.de, draft) */}
         <div>
-          <div className="overflow-hidden rounded-2xl border border-line shadow-card">
-            <ProductImage
-              imageKey={product.imageKey}
-              colour={colour.hex}
-              photo={product.image}
-              priority
-              variant={imageIdx}
-              label={`${de.a11y.placeholderImage}: ${product.name}, ${colour.name}`}
-              className="!aspect-[5/4]"
-            />
+          <div className="overflow-hidden rounded-xl border border-line shadow-card">
+            <ProductImage photo={product.image} priority />
           </div>
-          <ul className={`mt-4 grid grid-cols-4 gap-3 ${product.image ? "hidden" : ""}`}>
-            {[0, 1, 2, 3].map((i) => (
-              <li key={i}>
-                <button
-                  type="button"
-                  onClick={() => setImageIdx(i)}
-                  aria-label={t.imageLabel(i + 1)}
-                  aria-pressed={imageIdx === i}
-                  className={`block w-full overflow-hidden rounded-lg border-2 ${
-                    imageIdx === i ? "border-navy" : "border-line hover:border-navy/50"
-                  }`}
-                >
-                  <ProductImage
-                    imageKey={product.imageKey}
-                    colour={colour.hex}
-                    variant={i}
-                    label={`${de.a11y.placeholderImage}: ${t.imageLabel(i + 1)}`}
-                  />
-                </button>
-              </li>
-            ))}
-          </ul>
         </div>
 
         {/* Buying panel */}
@@ -140,13 +109,13 @@ export function ProductDetail({ product }: { product: Product }) {
           <ul className="mt-5 space-y-2">
             {product.features.map((f) => (
               <li key={f} className="flex items-start gap-3 text-base text-ink">
-                <Check className="mt-1 h-5 w-5 shrink-0 text-success" aria-hidden />
+                <Check className="mt-1 h-5 w-5 shrink-0 text-navy" aria-hidden />
                 {f}
               </li>
             ))}
           </ul>
 
-          <div className="mt-8 space-y-6 rounded-2xl border border-line bg-mist p-6">
+          <div className="mt-8 space-y-6 rounded-xl border border-line bg-mist p-6">
             <fieldset>
               <legend className="mb-3 text-base font-bold text-navy">
                 {t.colour}: <span className="font-semibold text-ink">{colour.name}</span>
@@ -281,7 +250,7 @@ export function ProductDetail({ product }: { product: Product }) {
               <ul className="space-y-3">
                 {t.delivery.map((line) => (
                   <li key={line} className="flex items-start gap-3 text-lg text-ink">
-                    <Check className="mt-1.5 h-5 w-5 shrink-0 text-success" aria-hidden />
+                    <Check className="mt-1.5 h-5 w-5 shrink-0 text-navy" aria-hidden />
                     {line}
                   </li>
                 ))}

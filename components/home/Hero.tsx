@@ -39,14 +39,15 @@ export function Hero() {
         </div>
 
         {/* Hero collage: real photos from ex-add.de (draft). */}
-        <div className="rounded-2xl border border-white/15 bg-white/5 p-3 sm:p-4">
+        <div className="rounded-xl border border-white/15 bg-white/5 p-3 sm:p-4">
           <div className="grid grid-cols-[1.15fr_1fr] gap-3 sm:gap-4">
             <div className="relative min-h-[18rem] overflow-hidden rounded-xl bg-white/10">
               <Image
                 src="/products/hero-praesent-set.webp"
                 alt={h.photoAlt}
                 fill
-                priority
+                loading="eager"
+                fetchPriority="high"
                 sizes="(min-width: 1024px) 300px, 45vw"
                 className="object-cover"
               />
@@ -56,7 +57,7 @@ export function Hero() {
                 const p = getProduct(slug);
                 return p ? (
                   <li key={slug} className="overflow-hidden rounded-xl bg-white">
-                    <ProductImage imageKey={p.imageKey} photo={p.image} label={p.name} />
+                    <ProductImage photo={p.image} />
                   </li>
                 ) : null;
               })}

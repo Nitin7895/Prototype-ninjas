@@ -115,7 +115,7 @@ export function QuoteDrawer() {
               <button
                 type="button"
                 onClick={clear}
-                className="mt-2 flex min-h-12 w-full items-center justify-center rounded-lg text-base font-semibold text-muted underline underline-offset-4 hover:text-danger"
+                className="mt-2 flex min-h-12 w-full items-center justify-center rounded-lg text-base font-semibold text-muted underline underline-offset-4 hover:text-heading"
               >
                 {t.clear}
               </button>

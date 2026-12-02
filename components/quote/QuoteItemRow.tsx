@@ -37,7 +37,7 @@ export function QuoteItemRow({ item }: { item: QuoteItem }) {
           type="button"
           onClick={() => remove(item.id)}
           aria-label={t.removeLabel(item.name)}
-          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg text-muted transition-colors hover:bg-navy-50 hover:text-danger"
+          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg text-muted transition-colors hover:bg-navy-50 hover:text-heading"
         >
           <Trash2 className="h-5 w-5" aria-hidden />
         </button>
