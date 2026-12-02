@@ -52,9 +52,8 @@ export const de = {
   },
 
   hero: {
-    eyebrow: "Werbeartikel aus Nürnberg",
     title: "Werbeartikel für Ihr Unternehmen. Persönlich beraten, zuverlässig geliefert.",
-    text: "Seit 2002 beraten wir Unternehmen, Handwerksbetriebe und Institutionen bei Auswahl und Veredelung ihrer Werbemittel. Sie erhalten eine faire Kalkulation und einen festen Ansprechpartner.",
+    text: "Seit 2002 beraten wir Sie bei Auswahl und Veredelung Ihrer Werbemittel.",
     primary: "Angebot anfragen",
     secondary: "Produkte ansehen",
     photoAlt: "Präsentkorb mit Wein, Pralinen und Schokolade",
@@ -62,16 +61,16 @@ export const de = {
 
   trust: [
     {
-      title: "Seit 2002",
-      text: "In Nürnberg gegründet, in Bayern verwurzelt.",
+      title: "In Nürnberg zu Hause",
+      text: "Mit Wurzeln in Bayern.",
     },
     {
       title: "Zertifizierte Produkte",
       text: "Wir wählen unsere Produkte sorgfältig aus.",
     },
     {
-      title: "Persönliche Beratung",
-      text: "Ein fester Ansprechpartner für Ihre Anfrage.",
+      title: "Fester Ansprechpartner",
+      text: "Von der Anfrage bis zur Lieferung.",
     },
   ],
 
@@ -107,7 +106,7 @@ export const de = {
 
   trustLine: {
     label: "Erfahrung",
-    text: "Seit 2002 für Unternehmen, Handwerksbetriebe und Institutionen",
+    text: "Für Unternehmen, Handwerksbetriebe und Institutionen",
   },
 
   logoShowcase: {
@@ -150,7 +149,7 @@ export const de = {
       },
       {
         title: "Anfrage senden",
-        text: "Teilen Sie uns Menge, Veredelung und Wunschtermin mit. Die Anfrage ist kostenlos und unverbindlich.",
+        text: "Teilen Sie uns Menge, Veredelung und Wunschtermin mit.",
       },
       {
         title: "Angebot erhalten",
@@ -170,11 +169,11 @@ export const de = {
       },
       {
         title: "Persönliche Beratung",
-        text: "Sie sprechen mit einem festen Ansprechpartner und erhalten eine ehrliche Empfehlung.",
+        text: "Wir hören Ihnen zu und geben Ihnen eine ehrliche Empfehlung.",
       },
       {
         title: "Geprüfte Qualität",
-        text: "Wir achten auf zertifizierte Produkte und eine saubere Veredelung.",
+        text: "Wir achten auf eine saubere Veredelung bis ins Detail.",
       },
       {
         title: "Langfristige Partnerschaft",
@@ -199,7 +198,7 @@ export const de = {
 
   footer: {
     about:
-      "Ihr Partner für Werbeartikel in Nürnberg. Persönliche Beratung, faire Kalkulation und zuverlässige Lieferung.",
+      "Ihre Agentur für Werbeartikel und Werbemittel in Nürnberg.",
     groups: [
       {
         title: "Unternehmen",

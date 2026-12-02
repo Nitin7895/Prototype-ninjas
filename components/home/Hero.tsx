@@ -20,10 +20,6 @@ export function Hero() {
     >
       <Container className="grid items-center gap-12 pb-14 pt-14 md:pt-20 lg:grid-cols-[1fr_1.05fr] lg:gap-16 lg:pb-16 lg:pt-20">
         <div>
-          <p className="mb-5 flex items-center gap-3 text-sm font-bold uppercase tracking-[0.18em] text-amber">
-            <span className="h-px w-10 bg-amber" aria-hidden />
-            {h.eyebrow}
-          </p>
           <h1 id="hero-title" className="text-4xl leading-[1.15] text-white sm:text-5xl">
             {h.title}
           </h1>
